@@ -1,7 +1,7 @@
 {
   "schema": "kafka.books.category-enrichments.v1",
   "rule_version": "ndc-map-v1",
-  "updated_at": "2026-11-28T07:59:55.471Z",
+  "updated_at": "2026-11-28T20:16:38.219Z",
   "records": [
     {
       "work_id": "wrk_0040f74352d9",

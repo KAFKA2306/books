@@ -1,7 +1,7 @@
 {
   "schema": "kafka.books.category-enrichment-state.v1",
   "rule_version": "ndc-map-v1",
-  "updated_at": "2026-11-29T07:39:49.439Z",
+  "updated_at": "2026-11-29T20:40:15.664Z",
   "attempts": {
     "wrk_0025172962b9": {
       "attempted_at": "2026-11-15T18:56:36.196Z",
@@ -3855,16 +3855,16 @@
       "provider_error": null
     },
     "wrk_6c3f9c37a3bb": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_6c453b5621d5": {
       "attempted_at": "2026-08-15T01:52:36.924Z",
@@ -6109,16 +6109,16 @@
       "provider_error": null
     },
     "wrk_a7b016b2ac29": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_a7d1834e060f": {
       "attempted_at": "2026-08-19T06:14:19.380Z",
@@ -7896,16 +7896,16 @@
       "provider_error": null
     },
     "wrk_ea59e7c6592c": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_eab952681c53": {
       "attempted_at": "2026-08-20T19:04:15.088Z",
@@ -8052,16 +8052,16 @@
       "provider_error": null
     },
     "wrk_efe08a8e7756": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_effe6c528968": {
       "attempted_at": "2026-08-22T07:03:07.324Z",
@@ -8220,16 +8220,16 @@
       "provider_error": null
     },
     "wrk_f217a256db6a": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_f2453d9d6768": {
       "attempted_at": "2026-11-04T19:51:40.177Z",
@@ -8460,16 +8460,16 @@
       "provider_error": null
     },
     "wrk_f8681b0151fc": {
-      "attempted_at": "2026-11-28T07:59:55.471Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-11-29T07:59:55.471Z",
+      "attempted_at": "2026-11-29T20:40:15.664Z",
+      "outcome": "no_candidate",
+      "next_attempt_at": "2026-12-13T20:40:15.664Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_f892fc99d026": {
       "attempted_at": "2026-08-21T07:11:05.037Z",

@@ -1,7 +1,7 @@
 {
   "schema": "kafka.books.category-enrichment-state.v1",
   "rule_version": "ndc-map-v1",
-  "updated_at": "2026-12-01T02:30:51.946Z",
+  "updated_at": "2026-12-04T20:58:03.048Z",
   "attempts": {
     "wrk_0025172962b9": {
       "attempted_at": "2026-11-15T18:56:36.196Z",
@@ -8232,9 +8232,9 @@
       "provider_error": null
     },
     "wrk_f2453d9d6768": {
-      "attempted_at": "2026-11-04T19:51:40.177Z",
+      "attempted_at": "2026-12-04T20:58:03.048Z",
       "outcome": "ambiguous",
-      "next_attempt_at": "2026-12-04T19:51:40.177Z",
+      "next_attempt_at": "2027-01-03T20:58:03.048Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,

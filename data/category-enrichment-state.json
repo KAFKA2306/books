@@ -1,7 +1,7 @@
 {
   "schema": "kafka.books.category-enrichment-state.v1",
   "rule_version": "ndc-map-v1",
-  "updated_at": "2026-12-18T12:58:53.765Z",
+  "updated_at": "2026-12-18T22:08:58.392Z",
   "attempts": {
     "wrk_0025172962b9": {
       "attempted_at": "2026-12-16T08:41:03.531Z",
@@ -5411,9 +5411,9 @@
       "provider_error": null
     },
     "wrk_947b1ef82551": {
-      "attempted_at": "2026-11-18T20:39:48.890Z",
+      "attempted_at": "2026-12-18T22:08:58.392Z",
       "outcome": "ambiguous",
-      "next_attempt_at": "2026-12-18T20:39:48.890Z",
+      "next_attempt_at": "2027-01-17T22:08:58.392Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
@@ -5579,16 +5579,16 @@
       "provider_error": null
     },
     "wrk_9840c2b1ec44": {
-      "attempted_at": "2026-12-17T13:24:36.115Z",
-      "outcome": "provider_error",
-      "next_attempt_at": "2026-12-18T13:24:36.115Z",
+      "attempted_at": "2026-12-18T22:08:58.392Z",
+      "outcome": "ambiguous",
+      "next_attempt_at": "2027-01-17T22:08:58.392Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
       "ndc_scheme": null,
       "ndc_code": null,
       "source_isbn13": null,
-      "provider_error": "ndl request failed: ndl returned HTTP 429"
+      "provider_error": null
     },
     "wrk_984a6bd5f73c": {
       "attempted_at": "2026-08-11T02:30:58.716Z",

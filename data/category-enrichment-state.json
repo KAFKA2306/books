@@ -1,7 +1,7 @@
 {
   "schema": "kafka.books.category-enrichment-state.v1",
   "rule_version": "ndc-map-v1",
-  "updated_at": "2026-12-19T21:27:48.567Z",
+  "updated_at": "2026-12-21T15:44:09.098Z",
   "attempts": {
     "wrk_0025172962b9": {
       "attempted_at": "2026-12-16T08:41:03.531Z",
@@ -3922,9 +3922,9 @@
       "provider_error": null
     },
     "wrk_6e6b1be2e06d": {
-      "attempted_at": "2026-11-21T07:22:12.892Z",
+      "attempted_at": "2026-12-21T15:44:09.098Z",
       "outcome": "ambiguous",
-      "next_attempt_at": "2026-12-21T07:22:12.892Z",
+      "next_attempt_at": "2027-01-20T15:44:09.098Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
@@ -8340,9 +8340,9 @@
       "provider_error": null
     },
     "wrk_f6f5461c2b25": {
-      "attempted_at": "2026-11-21T07:22:12.892Z",
+      "attempted_at": "2026-12-21T15:44:09.098Z",
       "outcome": "ambiguous",
-      "next_attempt_at": "2026-12-21T07:22:12.892Z",
+      "next_attempt_at": "2027-01-20T15:44:09.098Z",
       "title_normalization_version": "bibliographic-suffix-v10",
       "source_data_provider": "iss-ndl-opac",
       "category": null,
